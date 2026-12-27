@@ -1,0 +1,42 @@
+/* 빌더의 기본 CSS 다음에 불러온다. 바꿀 것만 적는다. */
+@font-face {
+    font-family: 'Giants';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2307-1@1.1/Giants-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Giants';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2307-1@1.1/Giants-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+:root {
+    /* 빌더는 문서나 CSS가 가리키는 파일만 복사한다. favicon.ico를 사이트에 넣으려고 적어 둔다. */
+    --favicon: url(favicon.ico);
+}
+
+html,
+body {
+    font-family: 'Giants', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Giants', Montserrat, sans-serif;
+}
+
+.about-profile-side {
+    align-content: flex-start;
+}
+
+/* 하단 저작권 표시 뒤에 붙는 문구 */
+.footer-below .col-lg-12::after {
+    content: "· Powered by Underpromotion";
+}

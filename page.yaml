@@ -1,0 +1,11 @@
+pages:
+  - link: /
+    sections:
+      - { title: 소개, source: docs/소개.md, type: about }
+      - { title: CV-Val, source: docs/cv-val.md, type: about }
+      - { title: Sit-Val, source: docs/sit-val.md, type: about }
+      - { title: 상세보기, source: docs/projects, type: portfolio, tag: 야구, nav: false }
+
+  # 예전 주소를 CV-Val의 해당 화면으로 넘긴다
+  - { link: /track/, title: CV-Val, source: docs/redirects/track.md, type: about, nav: false }
+  - { link: /pose/, title: CV-Val, source: docs/redirects/pose.md, type: about, nav: false }

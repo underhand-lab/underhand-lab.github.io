@@ -2,7 +2,3 @@
 
 _site
 node_modules
-
-# 예전 Jekyll 빌드의 흔적
-.jekyll-cache
-Gemfile.lock

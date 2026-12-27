@@ -11,6 +11,7 @@ style.css             기본 모양에 덧씌우는 CSS
 docs/
 ├ 소개.md, cv-val.md, sit-val.md    첫 화면의 소개
 ├ projects/                         프로젝트 상세 페이지
+├ blog/                             블로그 글. 다른 사이트의 글은 누르면 그 주소로 넘어간다
 └ redirects/                        예전 주소를 넘기는 페이지
 ```
 

@@ -40,3 +40,18 @@ h6 {
 .footer-below .col-lg-12::after {
     content: "· Powered by Underpromotion";
 }
+
+/* 메뉴가 늘어도 사이트 이름이 두 줄로 꺾이지 않게 한다 */
+.brand-name {
+    white-space: nowrap;
+}
+
+/* 좁은 화면에서 넘친 메뉴의 앞쪽까지 옆으로 넘겨 볼 수 있게 한다 */
+.navbar-nav {
+    justify-content: flex-start;
+    padding-left: 14px;
+}
+
+.navbar-nav > li:first-child {
+    margin-left: auto;
+}

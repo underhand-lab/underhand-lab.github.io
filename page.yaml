@@ -1,14 +1,45 @@
 pages:
   - link: /
     sections:
-      - { title: 소개, source: docs/소개.md, type: about }
-      - { title: CV-Val, source: docs/cv-val.md, type: about }
-      - { title: Sit-Val, source: docs/sit-val.md, type: about }
-      - { title: 상세보기, source: docs/projects, type: portfolio, tag: 야구, nav: false }
-      - { title: 블로그, source: docs/blog, type: post, limit: 4 }
+      - type: intro
+        menu: 소개
+        title: underhand-lab
+        description: 컴퓨터 기술을 이용하여 야구에 대한 깊은 이해를 추구합니다.
+      - source: docs/프로젝트.md
+        type: text
+      - title: 블로그
+        source: docs/blog
+        type: post
+        limit: 4
+      - title: 연락
+        source: docs/연락.md
+        type: text
 
-  - { link: /blog/, title: 블로그, source: docs/blog, type: post }
+  # 프로젝트의 상세 페이지를 만든다. 첫 화면의 슬라이드에서 연결하므로 메뉴에는 넣지 않는다
+  - link: /projects/
+    title: 프로젝트
+    source: docs/projects
+    type: portfolio
+    nav: false
 
-  # 예전 주소를 CV-Val의 해당 화면으로 넘긴다
-  - { link: /track/, title: CV-Val, source: docs/redirects/track.md, type: about, nav: false }
-  - { link: /pose/, title: CV-Val, source: docs/redirects/pose.md, type: about, nav: false }
+  - link: /blog/
+    title: 블로그
+    source: docs/blog
+    type: post
+
+  # 예전 주소를 CV-Val의 웹 앱과 사용 설명서로 넘긴다
+  - link: /track/
+    title: CV-Val
+    source: docs/redirects/track.md
+    type: about
+    nav: false
+  - link: /pose/
+    title: CV-Val
+    source: docs/redirects/pose.md
+    type: about
+    nav: false
+  - link: /project/cv-val/
+    title: CV-Val
+    source: docs/redirects/project-cv-val.md
+    type: about
+    nav: false

@@ -150,7 +150,6 @@ section.project-devices > p:first-of-type > img:nth-of-type(2) {
   right: 1%;
   bottom: calc(50% - 23cqw - var(--device-offset));
   border-radius: 13px;
-  object-position: left center;
 }
 
 section.project-devices > p:first-of-type > img:nth-of-type(3) {
@@ -160,7 +159,6 @@ section.project-devices > p:first-of-type > img:nth-of-type(3) {
   left: 5%;
   bottom: calc(50% - 20cqw - var(--device-offset));
   border-radius: 14px;
-  object-position: 17% center;
 }
 
 section.project-devices > p:first-of-type {

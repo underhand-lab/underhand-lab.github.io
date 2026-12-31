@@ -1,0 +1,7 @@
+{
+  // Marp for VS Code는 configure.yaml을 읽지 않아 테마를 여기에도 적는다.
+  "markdown.marp.themes": [
+    "./themes/home.css",
+    "./themes/project.css"
+  ]
+}

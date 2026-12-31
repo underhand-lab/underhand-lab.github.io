@@ -1,8 +1,8 @@
-view: split
+# 세로 화면에서는 이 문서를 대신 보여준다
+portrait: sit-val-세로.md
 link: /project/sit-val
-source: [https://underhand-lab.github.io/sit-val/, sit-val.md]
 thumbnail: sit-val.png
-summary: "🔧 &#10;🌟 야구 기대득점 시뮬레이션&#10;🎮 상태: 진행중"
+summary: 야구 기대득점 시뮬레이션 · 진행중
 social:
   - title: github
     info: Code

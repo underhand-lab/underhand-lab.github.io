@@ -6,3 +6,5 @@ copyright: underhand-lab
 email: skysea001010@gmail.com
 icon: myicon.png
 css: style.css
+color: { accent-color: "#d64545" }
+marp_themes: [themes/home.css, themes/project.css]

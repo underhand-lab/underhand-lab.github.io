@@ -32,8 +32,14 @@ h6 {
     font-family: 'Giants', Montserrat, sans-serif;
 }
 
-.about-profile-side {
-    align-content: flex-start;
+/* 첫 화면의 소개 아래에 놓는 야구공 실밥 */
+.home-intro p::after {
+    content: "";
+    display: block;
+    width: 168px;
+    height: 18px;
+    margin: 1.5rem 0 0;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='18'%3E%3Cpath d='M0 9h14' stroke='%23999999' stroke-opacity='.6'/%3E%3Cpath d='M4 2l4 5M8 11l-4 5' fill='none' stroke='%23d64545' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") repeat-x;
 }
 
 /* 하단 저작권 표시 뒤에 붙는 문구 */
@@ -46,12 +52,7 @@ h6 {
     white-space: nowrap;
 }
 
-/* 좁은 화면에서 넘친 메뉴의 앞쪽까지 옆으로 넘겨 볼 수 있게 한다 */
-.navbar-nav {
-    justify-content: flex-start;
-    padding-left: 14px;
-}
-
-.navbar-nav > li:first-child {
-    margin-left: auto;
+/* 첫 화면 소개 위의 여백. 빌더 기본값 128px에서 30px 줄인다 */
+#wrapper > .home-intro:first-child {
+    padding-top: 98px;
 }

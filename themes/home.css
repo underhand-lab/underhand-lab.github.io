@@ -1,0 +1,269 @@
+/* @theme home */
+/* @size a4 794px 1123px */
+/* 첫 화면의 프로젝트 슬라이드. 가로 장은 화면 캡처가 오른쪽, 세로 장(size: a4)은 위에 놓인다. */
+@import 'default';
+
+/* 사이트의 글꼴(style.css)과 같다. 슬라이드 안에는 style.css가 적용되지 않아 다시 적는다 */
+@font-face {
+    font-family: 'Giants';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2307-1@1.1/Giants-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Giants';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts_2307-1@1.1/Giants-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+section {
+  color-scheme: inherit;
+  background: var(--primary-bg, #fff);
+  color: light-dark(#171717, #e8e8e8);
+  font-family: 'Giants', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  font-size: 28px;
+  word-break: keep-all;
+  padding: 56px;
+}
+
+h6 {
+  margin: 0 0 0.4em;
+  color: light-dark(#666, #b8b8b8);
+  font-size: 0.75em;
+}
+
+h2 {
+  margin: 0 0 0.45em;
+  border: 0;
+  color: inherit;
+  font-size: 1.9em;
+}
+
+p {
+  margin: 0;
+  line-height: 1.55;
+}
+
+/* 링크만 있는 마지막 문단은 버튼으로 보여준다 */
+p:last-of-type:has(> a:first-child) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 32px;
+}
+
+p:last-of-type > a:first-child,
+p:last-of-type > a:first-child ~ a {
+  border: 2px solid var(--accent-color, #d64545);
+  border-radius: 999px;
+  padding: 0.2em 0.8em;
+  color: inherit;
+  font-size: 0.72em;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+h1, h2, h3, h4, h5, h6, a {
+  font-family: inherit;
+}
+
+/* 분류 문구 위의 실밥은 첫 화면의 소개와 같은 표시다 */
+h6::before {
+  content: "";
+  display: block;
+  width: 42px;
+  height: 18px;
+  margin-bottom: 10px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='18'%3E%3Cpath d='M0 9h14' stroke='%23999999' stroke-opacity='.6'/%3E%3Cpath d='M4 2l4 5M8 11l-4 5' fill='none' stroke='%23d64545' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") repeat-x;
+}
+
+section[data-size="a4"] {
+  width: 794px;
+  height: 1123px;
+  justify-content: flex-start;
+  font-size: 36px;
+}
+
+section[data-size="a4"] p:has(> img) {
+  display: flex;
+  align-items: center;
+  height: 500px;
+  margin-bottom: 48px;
+}
+
+section[data-size="a4"] p > img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Frame the original screenshots without baking the devices into an image. */
+section:is(.project-devices, .project-browser) > p:first-of-type {
+  position: absolute;
+  inset: 0 22px 0 auto;
+  width: calc(55% - 22px);
+  height: auto;
+  margin: 0;
+  display: grid;
+  place-items: center;
+}
+
+section[data-size="a4"]:is(.project-devices, .project-browser) > p:first-of-type {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  height: 500px;
+  margin-bottom: 48px;
+}
+
+section.project-devices > p:first-of-type > img,
+section.project-browser > p:first-of-type > img {
+  position: absolute;
+  box-sizing: border-box;
+  display: block;
+  height: auto;
+  background: #24272e;
+  box-shadow: 0 4px 10px #0004;
+}
+
+section.project-devices > p:first-of-type > img {
+  border: 6px solid #24272e;
+  outline: 1px solid #777e89;
+  object-fit: cover;
+}
+
+section.project-devices > p:first-of-type > img:nth-of-type(1) {
+  z-index: 1;
+  width: 88%;
+  aspect-ratio: 8 / 5;
+  left: 1%;
+  bottom: calc(50% - 11cqw - var(--device-offset));
+  border-radius: 12px;
+}
+
+section.project-devices > p:first-of-type > img:nth-of-type(2) {
+  z-index: 2;
+  width: 49%;
+  aspect-ratio: 5 / 3;
+  right: 1%;
+  bottom: calc(50% - 23cqw - var(--device-offset));
+  border-radius: 13px;
+  object-position: left center;
+}
+
+section.project-devices > p:first-of-type > img:nth-of-type(3) {
+  z-index: 3;
+  width: 18%;
+  aspect-ratio: 9 / 16;
+  left: 5%;
+  bottom: calc(50% - 20cqw - var(--device-offset));
+  border-radius: 14px;
+  object-position: 17% center;
+}
+
+section.project-devices > p:first-of-type {
+  --device-offset: 68px;
+  container-type: inline-size;
+}
+
+section.project-devices:not([data-size="a4"]) > p:first-of-type > img:nth-of-type(2) {
+  right: 15%;
+  width: 46%;
+  height: 32cqw;
+}
+
+section.project-devices:not([data-size="a4"]) > p:first-of-type > img:nth-of-type(3) {
+  bottom: calc(50% - 23cqw - var(--device-offset));
+}
+
+section[data-size="a4"].project-devices > p:first-of-type {
+  --device-offset: 34px;
+}
+
+section.project-devices > p:first-of-type::before,
+section.project-devices > p:first-of-type::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+  left: 45%;
+  transform: translateX(-50%);
+  background: #49505b;
+}
+
+section.project-devices > p:first-of-type::before {
+  top: calc(50% + 10cqw + var(--device-offset));
+  width: 9%;
+  height: 7cqw;
+  border-radius: 0 0 4px 4px;
+}
+
+section.project-devices > p:first-of-type::after {
+  top: calc(50% + 16cqw + var(--device-offset));
+  width: 22%;
+  height: 1.8cqw;
+  border-radius: 999px;
+}
+
+section.project-browser > p:first-of-type > img {
+  position: relative;
+  width: 94%;
+  border: solid #26292f;
+  border-width: 26px 4px 4px;
+  border-radius: 12px;
+  outline: 1px solid #7c838f;
+  object-fit: contain;
+}
+
+section.project-browser > p:first-of-type > img,
+section.project-browser > p:first-of-type::before,
+section.project-browser > p:first-of-type::after {
+  grid-area: 1 / 1;
+}
+
+section.project-browser > p:first-of-type::before {
+  content: "";
+  z-index: 1;
+  align-self: start;
+  justify-self: start;
+  width: 6px;
+  height: 6px;
+  margin: 10px 0 0 calc(3% + 10px);
+  border-radius: 50%;
+  background: #d46b64;
+  box-shadow: 10px 0 #d2aa65, 20px 0 #78ad89;
+}
+
+section.project-browser > p:first-of-type::after {
+  content: "underhand-lab.github.io/sit-val/";
+  z-index: 1;
+  align-self: start;
+  justify-self: stretch;
+  margin: 6px 5% 0 12%;
+  border-radius: 999px;
+  background: #191b21;
+  color: #d0d5de;
+  font: 10px / 14px monospace;
+  text-align: center;
+}
+
+section.project-browser > p:first-of-type {
+  align-content: center;
+}
+
+section[data-size="a4"].project-browser > p:first-of-type > img {
+  height: auto;
+  max-height: 100%;
+}
+
+/* Align the home browser window with the optical center of the device group. */
+section.home-browser > p:first-of-type {
+  transform: translate(-5%, -4px);
+}
+
+section[data-size="a4"].home-browser > p:first-of-type {
+  width: min(100%, 566px);
+  margin-inline: auto;
+  transform: translateY(-38px);
+}

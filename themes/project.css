@@ -1,0 +1,59 @@
+/* @theme project */
+/* @size a4 794px 1123px */
+/* 프로젝트 상세 슬라이드. 색, 글꼴, 링크 버튼, 실밥은 home 테마를 그대로 쓴다 */
+@import 'home';
+
+section {
+  font-size: 24px;
+}
+
+section h2 {
+  font-size: 1.6em;
+}
+
+h2 img {
+  width: 1.1em;
+  height: 1.1em;
+  margin-right: 0.25em;
+  vertical-align: -0.17em;
+}
+
+ul, ol {
+  margin: 0.8em 0 0;
+  padding-left: 1.2em;
+}
+
+li {
+  margin: 0.3em 0;
+  line-height: 1.45;
+}
+
+li::marker {
+  color: var(--accent-color, #d64545);
+}
+
+table {
+  margin-top: 0.8em;
+  font-size: 0.9em;
+}
+
+/* 기본 테마의 밝은 줄 배경을 지워 어두운 화면에서도 읽히게 한다 */
+table tr, table tr:nth-child(2n), th, td {
+  background: transparent;
+  color: inherit;
+  border-color: light-dark(#d4d4d4, #4a4a4a);
+}
+
+section[data-size="a4"] {
+  width: 794px;
+  height: 1123px;
+  font-size: 30px;
+}
+
+section.project-browser:not([data-size="a4"]) {
+  padding-right: 52%;
+}
+
+section.project-browser:not([data-size="a4"]) > p:first-of-type {
+  width: calc(50% - 22px);
+}

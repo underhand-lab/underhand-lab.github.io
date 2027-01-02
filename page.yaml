@@ -9,7 +9,6 @@ pages:
         type: text
       - title: 블로그
         source: docs/blog
-        type: post
         limit: 4
       - title: 연락
         source: docs/연락.md
@@ -19,13 +18,11 @@ pages:
   - link: /projects/
     title: 프로젝트
     source: docs/projects
-    type: portfolio
     nav: false
 
   - link: /blog/
     title: 블로그
     source: docs/blog
-    type: post
 
   # 예전 주소를 CV-Val의 웹 앱과 사용 설명서로 넘긴다
   - link: /track/

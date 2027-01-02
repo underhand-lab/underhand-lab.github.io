@@ -16,4 +16,4 @@ concurrency:
 
 jobs:
   site:
-    uses: chess-freak/underpromotion/.github/workflows/build.yml@v1.4.0  # 빌더 버전 고정. 올릴 때는 미리보기로 먼저 확인한다
+    uses: chess-freak/underpromotion/.github/workflows/build.yml@v2.0.0  # 빌더 버전 고정. 올릴 때는 미리보기로 먼저 확인한다

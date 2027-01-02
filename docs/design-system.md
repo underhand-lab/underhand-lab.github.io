@@ -31,7 +31,7 @@ underhand-lab의 프로젝트가 함께 따르는 시각 기준입니다. 값은
 | 보조 `--text-muted` | `#666666` | `#9a9a9a` | 설명, 날짜 |
 | 선 `--line-color` | `#e5e5e5` | `#3a3a3a` | 테두리, 구분선 |
 
-강조색은 [configure.yaml](../configure.yaml)에서 정하고, 나머지는 빌더(Underpromotion `v1.4.0`)의 기본값입니다. 슬라이드 안의 글자색은 [home.css](../themes/home.css)에 따로 적혀 있습니다.
+강조색은 [configure.yaml](../configure.yaml)에서 정하고, 나머지는 빌더(Underpromotion `v2.0.0`)의 기본값입니다. 슬라이드 안의 글자색은 [home.css](../themes/home.css)에 따로 적혀 있습니다.
 
 강조색의 명암비는 흰 바탕에서 4.4:1, 어두운 바탕에서 3.9:1입니다. 작은 본문 글자의 권장 기준(4.5:1)에 못 미치므로, 긴 문장은 강조색으로 쓰지 않습니다.
 

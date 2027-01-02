@@ -19,14 +19,14 @@ docs/
 
 프로젝트를 추가하려면 `docs/projects/`에 `.md`를 넣습니다. 미리보기, 썸네일, 버튼은 옆에 이름이 같은 `.yaml`로 적습니다. 첫 화면에 소개하려면 `프로젝트.md`와 `프로젝트-세로.md`에 한 장씩 더합니다.
 
-빌더는 `.github/workflows/site.yml`에서 `v1.4.0`으로 고정해 둡니다. 올릴 때는 아래 명령의 버전도 함께 바꿉니다.
+빌더는 `.github/workflows/site.yml`에서 `v2.0.0`으로 고정해 둡니다. 올릴 때는 아래 명령의 버전도 함께 바꿉니다.
 
 ## 내 컴퓨터에서 보기
 
 Node.js 22 이상이 필요합니다.
 
 ```bash
-npx github:chess-freak/underpromotion#v1.4.0 preview
+npx github:chess-freak/underpromotion#v2.0.0 preview
 ```
 
-설정 방법은 빌더의 [글 쓰기](https://github.com/chess-freak/underpromotion/blob/v1.4.0/demo/docs/설명서/writing.md), [페이지 구성](https://github.com/chess-freak/underpromotion/blob/v1.4.0/demo/docs/설명서/page.md), [사이트 정보와 모양](https://github.com/chess-freak/underpromotion/blob/v1.4.0/demo/docs/설명서/configure.md) 문서에 있습니다.
+설정 방법은 빌더의 [글 쓰기](https://github.com/chess-freak/underpromotion/blob/v2.0.0/demo/docs/설명서/writing.md), [페이지 구성](https://github.com/chess-freak/underpromotion/blob/v2.0.0/demo/docs/설명서/page.md), [사이트 정보와 모양](https://github.com/chess-freak/underpromotion/blob/v2.0.0/demo/docs/설명서/configure.md) 문서에 있습니다.

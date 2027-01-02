@@ -1,12 +1,11 @@
+# 상세 화면은 문서로 펼치지 않고 슬라이드를 한 장씩 보여준다. project 테마의 틀이 문서에는 적용되지 않는다
+view: marp
+start: slide
 # 세로 화면에서는 이 문서를 대신 보여준다
 portrait: sit-val-세로.md
 link: /project/sit-val
 thumbnail: sit-val.png
 summary: 야구 기대득점 시뮬레이션 · 진행중
-social:
-  - title: github
-    info: Code
-    url: https://github.com/underhand-lab/sit-val
-  - title: edge
-    info: App
-    url: https://underhand-lab.github.io/sit-val/
+buttons:
+  - { label: Code, icon: github, url: https://github.com/underhand-lab/sit-val }
+  - { label: App, icon: edge, url: https://underhand-lab.github.io/sit-val/ }
